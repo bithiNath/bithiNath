@@ -1,7 +1,7 @@
 <div align="center">
 
 # Bithi Nath
-### Data Analyst · Ex-Finance & Audit Professional · Economist
+### Aspiring Data Analyst | SQL · Python · Power BI | Economics, Finance & Audit Background
 
 *Bridging rigorous financial expertise with modern data science to extract decisions from noise.*
 
@@ -14,10 +14,11 @@
 
 ## About
 
-I'm a former **Senior Officer at Energypac Electronics**, where I specialized in Banking, Treasury, Internal Audit, and Costing. After years of working at the intersection of financial operations and analytical problem-solving, I made a deliberate transition into **Data Science and Analytics** — bringing a practitioner's eye for what numbers actually mean in business contexts.
-
-My academic foundation in **Economics** (MSS & BSS) combined with an ongoing **CMA** qualification informs how I approach data: not just as patterns to visualize, but as evidence for decisions. I'm currently building toward **Predictive Analytics** and **ML-driven decision systems** that can model complex economic and behavioral patterns.
-
+Aspiring data analyst with hands-on skills in **SQL, Python, Power BI, Tableau and Excel**. I work on end-to-end analytics projects: cleaning and modelling data, writing SQL queries, and building dashboards that turn data into clear business insights.
+ 
+I studied Economics (BSS and MSS) at Noakhali Science and Technology University, which gave me a solid base in statistics and quantitative analysis for data work.
+ 
+I also bring 2+ years of professional experience in finance, accounts and internal audit, working with financial reports, SAP data and audit controls.
 
 ## Technical Stack
 
